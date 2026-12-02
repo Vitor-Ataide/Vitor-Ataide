@@ -7,7 +7,7 @@ I'm a Systems Analysis and Development student at UNIP with a technical backgrou
 
 ---
 
-## 🌐 Where to find me
+
 
 <!-- Replace the placeholders with your actual profile information.
 <p align="left">
